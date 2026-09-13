@@ -1,7 +1,7 @@
-let MesCitations =["« Le succès, c’est tomber sept fois et se relever huit fois. » — Proverbe japonais","« La vie est un voyage, pas une destination. » — Ralph Waldo Emerson","« Croyez en vous et vous serez invincible. » — Anonyme","« Chaque jour est une nouvelle chance de changer votre vie. » — Anonyme","« Le seul moyen de faire du bon travail est d’aimer ce que vous faites. » — Steve Jobs","« N’abandonnez jamais, car les grandes choses prennent du temps. » — Anonyme","« La réussite appartient à ceux qui travaillent dur. » — Anonyme","« Il n’est jamais trop tard pour devenir ce que vous auriez pu être. » — George Eliot"]
+let MesCitations =["« Le succès, c’est tomber sept fois et se relever huit fois. »  Proverbe japonais","« La vie est un voyage, pas une destination. »  Ralph Waldo Emerson","« Croyez en vous et vous serez invincible. »  Anonyme","« Chaque jour est une nouvelle chance de changer votre vie. »  Anonyme","« Le seul moyen de faire du bon travail est d’aimer ce que vous faites. »  Steve Jobs","« N’abandonnez jamais, car les grandes choses prennent du temps. »  Anonyme","« La réussite appartient à ceux qui travaillent dur. »  Anonyme","« Il n’est jamais trop tard pour devenir ce que vous auriez pu être. »  George Eliot"]
 
 let resultat = document.getElementById("resultat");
-resultat.textContent = MesCitations;
+// resultat.textContent = MesCitations;
 let bouton = document.getElementById("btn")
 let color='123456789ABCDEF'
 let colorbody=""
